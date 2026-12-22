@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+*.zip
+.env
+.agensi-eval-cache.json
+*-report.html
+*-report.json
